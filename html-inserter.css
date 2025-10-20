@@ -1,0 +1,161 @@
+/* Модалка для HTML-вставки */
+.hi-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  backdrop-filter: blur(4px);
+}
+
+.hi-modal {
+  background: #0f1622;
+  border-radius: 16px;
+  border: 1px solid #1f2b3b;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.8);
+  width: 90%;
+  max-width: 900px;
+  max-height: 85vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hi-header {
+  padding: 20px;
+  border-bottom: 1px solid #1f2b3b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hi-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.hi-close {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid #2a3441;
+  background: #1a2533;
+  color: #9fb2c6;
+  cursor: pointer;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.hi-close:hover {
+  background: #2a3441;
+  color: #ffffff;
+}
+
+.hi-body {
+  padding: 20px;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.hi-section {
+  margin-bottom: 20px;
+}
+
+.hi-label {
+  display: block;
+  font-size: 13px;
+  color: #9fb2c6;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.hi-textarea {
+  width: 100%;
+  min-height: 150px;
+  padding: 12px;
+  background: #111925;
+  border: 1px solid #213247;
+  border-radius: 10px;
+  color: #e4eef9;
+  font-family: 'Courier New', monospace;
+  font-size: 13px;
+  resize: vertical;
+  transition: border-color 0.2s;
+}
+
+.hi-textarea:focus {
+  outline: none;
+  border-color: #2ea8ff;
+  box-shadow: 0 0 0 3px rgba(46,168,255,0.1);
+}
+
+.hi-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px;
+  background: #111925;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.hi-checkbox {
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+  accent-color: #2ea8ff;
+}
+
+.hi-checkbox-label {
+  color: #e4eef9;
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.hi-footer {
+  padding: 20px;
+  border-top: 1px solid #1f2b3b;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.hi-btn {
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid #2a3441;
+  background: #1a2533;
+  color: #e4eef9;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.hi-btn:hover {
+  background: #2a3441;
+}
+
+.hi-btn.primary {
+  background: #2ea8ff;
+  border-color: #1e98ef;
+  color: #ffffff;
+}
+
+.hi-btn.primary:hover {
+  background: #1e98ef;
+  box-shadow: 0 4px 12px rgba(46,168,255,0.3);
+}
+
+.hi-note {
+  font-size: 12px;
+  color: #6b7280;
+  margin-top: 6px;
+  line-height: 1.4;
+}
